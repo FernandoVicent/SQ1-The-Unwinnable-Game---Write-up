@@ -1,4 +1,4 @@
-<img width="1279" height="994" alt="image" src="https://github.com/user-attachments/assets/b798eda9-34f3-40ba-b55d-39a204b0a2b8" /># SQ1: The Unwinnable Game
+# SQ1: The Unwinnable Game
 
 >  **TryHackME CTF Writeup** — Exploração de uma aplicação web vulnerável a falsificação de assinatura HMAC (segredo exposto no client-side) e injeção de comando (Command Injection), seguida de escalação de privilégios via script de automação com permissões de root.
 > 
